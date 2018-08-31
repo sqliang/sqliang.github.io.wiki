@@ -20,9 +20,11 @@ https://juejin.im/post/5a32705a6fb9a045117127fa
 ============小程序是否可以引入这种开发模式？？？？（提供便利的开发、部署体验，面向不同的定制需求）
 **使用前端插件化的形式进行个性化扩展**
 **可以容纳多个技术栈**
+https://microfrontend.cn/
+https://microfrontend.cn/#%E5%AE%9E%E6%96%BD%E5%BE%AE%E5%89%8D%E7%AB%AF%E7%9A%84%E5%85%AD%E7%A7%8D%E6%96%B9%E5%BC%8F
+
 
 ## 5. 领域模型的封装解决方案—
-
 ### 基于后端原始Model提炼出不同的应用Model，对数据进行格式化 如DDM工具：https://github.com/phodal/ddm
 ### 处理后端接口流和数据格式化工具， Rxjs等
 > 前端View的渲染多变，跟随这需求变化很大，接口一般增加的比较快。目前很多MVVM已经简化了视图层的处理，但是仍然有很多业务逻辑代码跟视图代码耦合在一起。因此，可以考虑：
@@ -46,4 +48,3 @@ https://mp.weixin.qq.com/s/HHr0ngSs6eBxZ-miYB3U3A
 1. Radio,Radio-Group
 2. Scroll-View，Table(可回收DOM，涉及性能优化)
 3. docker，sentry
-### 
