@@ -10,3 +10,6 @@ https://github.com/frontend9/fe9-library/blob/master/MEMBERS.md
 ## 3. JSX的一个替代库
 
 https://github.com/developit/htm/blob/master/LICENSE
+
+## 4. xstate， 一个不错的有限状态机库
+https://github.com/davidkpiano/xstate
