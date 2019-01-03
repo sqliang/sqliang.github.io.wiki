@@ -19,3 +19,8 @@ https://github.com/bvaughn/react-window
 
 ## 6. googleChromeLabs / carlo
 https://github.com/GoogleChromeLabs/carlo
+
+## goproxy, a http proxy library for go
+https://github.com/elazarl/goproxy
+
+
