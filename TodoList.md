@@ -1,3 +1,9 @@
+## 代理的使用（HTTP HTTPS抓包，替换等操作）
+> 级别: P0
+1、基于Charles的各种使用心得，可以配置一些东西来完成日常工作中的使用
+2、基于开源代码库来使用，并且深入学习代理
+github地址：https://github.com/avwo/whistle 官网地址：https://wproxy.org/whistle/
+
 ## es8新特性
 https://juejin.im/post/5b353534f265da595f0d3f7e
 
@@ -6,7 +12,6 @@ https://juejin.im/post/5b353534f265da595f0d3f7e
 ### 资料收集
 
 ## 2. axios在项目中的使用，二次封装经验总结（尽量出一个文件）
-
 ### 资料收集
 https://juejin.im/post/5a293e50f265da432153f190
 https://juejin.im/entry/598a4f095188257deb5e8c07
@@ -47,4 +52,4 @@ https://mp.weixin.qq.com/s/HHr0ngSs6eBxZ-miYB3U3A
 ### 从目前开发中提取除可用的组件
 1. Radio,Radio-Group
 2. Scroll-View，Table(可回收DOM，涉及性能优化)
-3. docker，sentry
+_3. docker，sentry_
