@@ -4,7 +4,7 @@
 
 ![](https://cdn-images-1.medium.com/max/1600/1*Su-0eftp-6fnxitqXijn0w.png)
 
-## 文章地址：
+### 文章地址：
 https://blog.logrocket.com/taming-the-front-end-monolith-dbaede402c39
 ### 相关代码库地址：
 1、https://github.com/FlorianRappl/react-arbiter
