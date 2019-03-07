@@ -11,6 +11,7 @@ https://blog.logrocket.com/taming-the-front-end-monolith-dbaede402c39
 2、https://github.com/FlorianRappl/portal-sample
 3、https://github.com/smapiot/piral（Prial： Easily build a next generation portal application）
 
+## Promise总结，分片上传Promise实现，Promise控制
 
 ## 代理的使用（HTTP HTTPS抓包，替换等操作）
 > 级别: P0
