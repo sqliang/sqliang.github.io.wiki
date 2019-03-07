@@ -1,7 +1,19 @@
+## 一个不错的架构设计学习。对后期复杂的设计有很好的指导作用
+**级别： P0**
+> 作用：对于更大集成portal-like application能解决前端庞大的耦合。文章内容可以仔细吸收，其中的github代码库需要重点分析下。
+
+![](https://cdn-images-1.medium.com/max/1600/1*Su-0eftp-6fnxitqXijn0w.png)
+
+## 文章地址：
+https://blog.logrocket.com/taming-the-front-end-monolith-dbaede402c39
+### 相关代码库地址：
+1、https://github.com/FlorianRappl/react-arbiter
+2、https://github.com/FlorianRappl/portal-sample
+3、https://github.com/smapiot/piral（Prial： Easily build a next generation portal application）
+
+
 ## 代理的使用（HTTP HTTPS抓包，替换等操作）
 > 级别: P0
-
-
 1、基于Charles的各种使用心得，可以配置一些东西来完成日常工作中的使用
 2、基于开源代码库来使用，并且深入学习代理
 github地址：https://github.com/avwo/whistle 官网地址：https://wproxy.org/whistle/
@@ -9,11 +21,8 @@ github地址：https://github.com/avwo/whistle 官网地址：https://wproxy.org
 ## es8新特性
 https://juejin.im/post/5b353534f265da595f0d3f7e
 
-## 1. 正则表达式的总结
-### 起源：师兄问了一个比较难的正则表达式判断，发现忘的差不多了，或许是没有学会
-### 资料收集
 
-## 2. axios在项目中的使用，二次封装经验总结（尽量出一个文件）
+## axios在项目中的使用，二次封装经验总结（尽量出一个文件）
 ### 资料收集
 https://juejin.im/post/5a293e50f265da432153f190
 https://juejin.im/entry/598a4f095188257deb5e8c07
@@ -49,9 +58,3 @@ https://mp.weixin.qq.com/s/HHr0ngSs6eBxZ-miYB3U3A
 ## 5. Feed流的推拉（原理解说，以及如何做到推拉结合）
 
 ## 6. 消息聊天的实现（原理解说）
-
-## 7. 问题考虑，以及对应实现
-### 从目前开发中提取除可用的组件
-1. Radio,Radio-Group
-2. Scroll-View，Table(可回收DOM，涉及性能优化)
-_3. docker，sentry_
