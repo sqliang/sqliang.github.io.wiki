@@ -1,3 +1,9 @@
+## -1. markdown 转化为幻灯片
+github地址： https://github.com/hiroppy/fusuma
+
+## 0. GitHub 的微信小程序客户端，代码开源
+github地址：https://github.com/huangjianke/Gitter
+
 ## 1. 基于node实现的跨平台web调试代理工具
 
 github地址：https://github.com/avwo/whistle
